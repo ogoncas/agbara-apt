@@ -1,18 +1,23 @@
-Package: xfce-store-dbgsym
-Source: xfce-store
+Package: xfce-store
 Version: 1.2
-Auto-Built-Package: debug-symbols
 Architecture: amd64
 Maintainer: xfce-store maintainers <contato@mateuscalixto.com.br>
-Installed-Size: 117
-Depends: xfce-store (= 1.2)
-Filename: pool/main/xfce-store-dbgsym_1.2_amd64.deb
-Size: 83772
-MD5sum: 284e52dfd8ac5c8f24076bb16c18b003
-SHA1: e5ec04ce5b29960476b34d48d09bda5b7ff1167b
-SHA256: 23a3e9984f4333d3a7193292b9bc7a3fedb04fc389b01feb175d07e11e7cbdf9
-Section: debug
+Installed-Size: 103
+Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), pkexec | policykit-1
+Recommends: appstream, flatpak, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
+Filename: pool/main/xfce-store_1.2_amd64.deb
+Size: 38724
+MD5sum: a1b1b5af0d0062f647370ac1e8b59ed4
+SHA1: edad3484b71e5d604c02827d9d49459a5814307d
+SHA256: c7b967ef7c2330e58157d49881cbb9836c5290ac51548056f9e93342dfa4e6ba
+Section: admin
 Priority: optional
-Description: debug symbols for xfce-store
-Build-Ids: bee84f231d17b8a9677f3cd4bef88cc6aa7d5600
+Description: app store for XFCE with Flathub and Debian packages
+ Graphical GTK 3 application store that lists, in a single view, Flatpak
+ applications from the configured remotes and graphical applications from
+ the Debian (apt) repositories.
+ .
+ It installs and removes both kinds of applications, simulating the removal
+ of Debian packages first and asking for confirmation when other packages
+ would be removed too.
 
