@@ -2,6 +2,9 @@
 
 Repositório oficial de pacotes `.deb` próprios do **Agbara Linux**.
 
+### Projetos Empacotados
+* `xfce-store` — https://github.com/ogoncas/xfce-store
+
 ## Como adicionar o repositório
 
 ### 1. Importar a chave GPG
