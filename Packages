@@ -1,0 +1,18 @@
+Package: xfce-store-dbgsym
+Source: xfce-store
+Version: 1.2
+Auto-Built-Package: debug-symbols
+Architecture: amd64
+Maintainer: xfce-store maintainers <contato@mateuscalixto.com.br>
+Installed-Size: 117
+Depends: xfce-store (= 1.2)
+Filename: pool/main/xfce-store-dbgsym_1.2_amd64.deb
+Size: 83772
+MD5sum: 284e52dfd8ac5c8f24076bb16c18b003
+SHA1: e5ec04ce5b29960476b34d48d09bda5b7ff1167b
+SHA256: 23a3e9984f4333d3a7193292b9bc7a3fedb04fc389b01feb175d07e11e7cbdf9
+Section: debug
+Priority: optional
+Description: debug symbols for xfce-store
+Build-Ids: bee84f231d17b8a9677f3cd4bef88cc6aa7d5600
+

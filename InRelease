@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Sat, 12 Dec 2026 07:57:41 +0000
+MD5Sum:
+ ee723e34e2eb249e86490fab2634c089              581 Packages
+ 4eddc83ff8e6c2e90540a61e53901fe8              409 Packages.gz
+ 434f4c3ffb0cbc88565394d7f59acd38               38 Release
+SHA1:
+ 44c65d338e26a69b7a32335d2541c8795366cb4b              581 Packages
+ cb3baa9859ba475a5505cf2fbe51a88137b0fd34              409 Packages.gz
+ 2e7ae275ae0f2ce2ec46378228adbaac91d59ed2               38 Release
+SHA256:
+ 79abe25e7f4e956a29e7f32a50a613aae3b12d8fbf26b3922dd97a195405d330              581 Packages
+ 4b5946147099e46547a3da7cefaa9d18861e9ffd14c345085e053e38bdc98c0a              409 Packages.gz
+ 7e1e6d0a0c0cdbbcba9d412d861f35f1353c8e2e32724df91074707baaa5bcf2               38 Release
+SHA512:
+ de93936dc1d26f2c98edecaf573773bbea89d08a9d7410bb0adc4fe6ab52f5f68efe8da30cf0fbd07e21be29f627556e760fa842bf564b5bbe22e3bbd123cf79              581 Packages
+ 3bcb15e0246b8bc0ce19eb50b88f799cfb3981d76ecf685f47aa7cf81df69a501d1ea7d03a62071c2bbcdd0408a39cf7befac82a8d92810145b4f88561408f1d              409 Packages.gz
+ 886b25f6afa9b9df57bd379fdbd9c4c21b91718ec49051e99e7b19e91299976aa2864cb93088b2490c90b8d733cb871d8c485aba0563a85ee92feacde5bda256               38 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEf2fdC9ZlU4oie8RALUJRYZmuMykFAmsc/o4ACgkQLUJRYZmu
+Myk5Bg/7BxNaGPHDRytw0RO27YHJ0eWLJtBZ3zWKL1OhPpmGJSVmtD4HKbASHp8D
+rVYFVblAuCAfJ63eKT0koGDbvx2DFsqRriaSpH1XfGN+ETL6M+Eo13Cz4N5FCAjy
+uLCKCdMgAPbzIoZVH1eEQ64JwF7r6hL0kF9RSuVNr883BARNH5AvgUI+ubNzBAxv
+K4s5zLnjkRvAiNgcO6+I0aNIzdfFwqoiPrBzIZMbFxOal/1GWsNrjR4m4zabF5iK
++njxgVXTEvd/kpaG+sU+Cpu6dYxZd/s9fI1zjEeSV8wi57/KoXM65pzWo8Lp2W00
+YBadtS6Vws4Iz4jxD5pEF6EqLtFN7tTrm4WOQNmy9t7t6mftFHb86QILK1b/hs51
+UiM6vpunUV7E13pAEHEoqHVcxL5AIeTy7RilAY5s7sVSy8BLPJg/T3IjOlBoW449
+VA4HsEtmaq+2i9kp7T/LNMJsZiM9nNnuVn0MmDnY/59cnYJfTHVK+A7v1MRyu/F9
+Nw+n7nfe5oGHfUxo8T/4QwVMOc9WdWFwJvOwRuu4R5TB8drPNsYxb5BGmrXzr465
+kOdLCY3tXnlzcZ3Mo4hmzPeKpfWfgqG7AwpiGhCholxxxPGUcp0YyS0YK/GdCuhq
+a69WBlGFwrbjR0CcGCpr9ngtkx/7opqwa/tpBlS2EapbOWMKpaA=
+=D7LR
+-----END PGP SIGNATURE-----
