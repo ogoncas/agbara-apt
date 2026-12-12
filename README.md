@@ -1,0 +1,32 @@
+# Agbara Linux — Repositório APT
+
+Repositório oficial de pacotes `.deb` próprios do **Agbara Linux**.
+
+## Como adicionar o repositório
+
+### 1. Importar a chave GPG
+```
+curl -fsSL [https://ogoncas.github.io/agbara-apt/public.key](https://ogoncas.github.io/agbara-apt/public.key) | sudo gpg --dearmor -o /etc/apt/keyrings/agbara-apt.gpg
+```
+
+### 2. Adicionar a fonte ao APT
+
+```
+echo "deb [signed-by=/etc/apt/keyrings/agbara-apt.gpg] [https://ogoncas.github.io/agbara-apt/](https://ogoncas.github.io/agbara-apt/) ./" | sudo tee /etc/apt/sources.list.d/agbara-apt.list
+```
+
+### 3. Atualizar e instalar pacotes
+
+```
+sudo apt update
+sudo apt install <nome-do-pacote>
+```
+
+---
+
+## Estrutura
+
+* `pool/main/` — Pacotes `.deb` do Agbara Linux
+* `Packages` / `Packages.gz` — Índice de pacotes disponíveis
+* `Release` / `InRelease` / `Release.gpg` — Metadados e assinaturas GPG
+* `public.key` — Chave pública para verificação dos pacotes
