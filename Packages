@@ -1,15 +1,15 @@
 Package: xfce-store
-Version: 1.5
+Version: 1.6
 Architecture: amd64
-Maintainer: xfce-store maintainers <contato@mateuscalixto.com.br>
+Maintainer: xfce-store maintainers <maintainer@example.com>
 Installed-Size: 162
-Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), pkexec | policykit-1
+Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), apt, pkexec | policykit-1
 Recommends: appstream, flatpak, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
-Filename: pool/main/xfce-store_1.5_amd64.deb
-Size: 63116
-MD5sum: 532930976d3a8cb0fac95a9bd23fdb62
-SHA1: 1f948c3575e5e1b8323ec439eeb5ef094aec7754
-SHA256: 04d9122318215bfe9a0e9e23d41c4bfb3e849124d9ffb38aaea9607889f01f85
+Filename: pool/main/xfce-store_1.6_amd64.deb
+Size: 62500
+MD5sum: 5375b963318359e382f0c407bc45a9a2
+SHA1: 78deac9e80fa47ce11063561d249087f403006a2
+SHA256: 1d9c3860b05ace9381b396aafda65b69126b4a4abbe2e57026332e10f697f7bb
 Section: admin
 Priority: optional
 Description: app store for XFCE with Flathub and Debian packages
