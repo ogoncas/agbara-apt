@@ -1,3 +1,22 @@
+Package: gerenciador-usuario
+Version: 1.0.0-1
+Architecture: amd64
+Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
+Installed-Size: 43
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.36.0), libgtk-3-0t64 (>= 3.5.12)
+Recommends: accountsservice, acl
+Filename: pool/main/gerenciador-usuario_1.0.0-1_amd64.deb
+Size: 10624
+MD5sum: 4e38eda2bcd96cc83ab091438b5b774d
+SHA1: f87aec11f0cc237e22c88575084e239e9a3b77cb
+SHA256: 05128f31c279253caa47c9b71cd0b7f51f426d5c115466b966439c03f8a83d69
+Section: xfce
+Priority: optional
+Description: Gerenciador de Usuário simples para XFCE
+ Substituto simples do Mugshot para o XFCE. Permite alterar a foto de perfil
+ (~/.face), o nome de exibição e o e-mail do utilizador atual através do
+ AccountsService, com fallback para ~/.face e ACL para o LightDM.
+
 Package: xfce-store
 Version: 1.7
 Architecture: amd64

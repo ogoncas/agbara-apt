@@ -4,6 +4,7 @@ Repositório oficial de pacotes `.deb` próprios do **Agbara Linux**.
 
 ### Projetos Empacotados
 * `xfce-store` — https://github.com/ogoncas/xfce-store
+* `gerenciador-usuario` - https://github.com/ogoncas/gerenciador-usuario
 
 ## Como adicionar o repositório
 
