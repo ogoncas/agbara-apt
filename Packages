@@ -18,17 +18,17 @@ Description: Gerenciador de Usuário simples para XFCE
  AccountsService, com fallback para ~/.face e ACL para o LightDM.
 
 Package: xfce-store
-Version: 1.7
+Version: 1.7.1
 Architecture: amd64
 Maintainer: xfce-store maintainers <maintainer@example.com>
-Installed-Size: 185
+Installed-Size: 198
 Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), apt, pkexec | policykit-1
 Recommends: appstream, flatpak, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
-Filename: pool/main/xfce-store_1.7_amd64.deb
-Size: 73180
-MD5sum: e7b5cf320afbd287eefbf3caa287f88d
-SHA1: 95896e9a43c2d7a40045323bfad26f5c07725138
-SHA256: 88a9228fa998ad380b71ba6df7342e3d103bd9991df4d31b8ac9871b9ca9f619
+Filename: pool/main/xfce-store_1.7.1_amd64.deb
+Size: 78252
+MD5sum: ff1ee11ec010754c865f028346ce3dbb
+SHA1: e1331dde835c9f252768f7da6e0e5a218ec8f665
+SHA256: b5d6ff21928a41da67a3e2a037819c0861cd0bb139b903805ebdc9841afdc870
 Section: admin
 Priority: optional
 Description: app store for XFCE with Flathub and Debian packages
