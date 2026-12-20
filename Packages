@@ -41,16 +41,16 @@ Description: app store for XFCE with Flathub and Debian packages
  would be removed too.
 
 Package: xfce4-modern-menu
-Version: 1.1
+Version: 1.2
 Architecture: amd64
 Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
-Installed-Size: 105
+Installed-Size: 121
 Depends: libc6 (>= 2.38), libcairo2 (>= 1.14.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.21.5), libxfce4panel-2.0-4 (>= 4.11.0), xfce4-panel
-Filename: pool/main/xfce4-modern-menu_1.1_amd64.deb
-Size: 23540
-MD5sum: 0b4db6831d177dfb9b3d724bb84e8e0c
-SHA1: 901c6ddc868ad77ddaa6cccef33da45ff35ed0d0
-SHA256: 6d24c28ec8ddc34dab2ac775c391f1f582c519dc570985b0051de6b441954eba
+Filename: pool/main/xfce4-modern-menu_1.2_amd64.deb
+Size: 27380
+MD5sum: 92bfa84089f07274a805505124bb1014
+SHA1: 14c2161312c4f3eafcfef3b076d030c81dca97ef
+SHA256: d98c9c99fafa9914869838bf6e660db5d0459fcda62b10e8cfb0397babe16d0e
 Section: xfce
 Priority: optional
 Description: Menu de aplicativos moderno para o XFCE
