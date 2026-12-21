@@ -17,6 +17,23 @@ Description: Gerenciador de Usuário simples para XFCE
  (~/.face), o nome de exibição e o e-mail do utilizador atual através do
  AccountsService, com fallback para ~/.face e ACL para o LightDM.
 
+Package: qogir-cursor-theme
+Version: 1.0.0
+Architecture: all
+Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
+Installed-Size: 14308
+Filename: pool/main/qogir-cursor-theme_1.0.0.deb
+Size: 235932
+MD5sum: cfe4259711ecab6b304bc04d61ce287e
+SHA1: dc4b167293037fc94a4914485bd41e0f13cda762
+SHA256: a74c64573e653040fa430f7e23658fa9ea57330caf7bc2e145225bec09661d74
+Section: x11
+Priority: optional
+Description: Qogir cursor themes (dark and white)
+ Tema de cursores Qogir em duas variantes: Qogir (escuro) e Qogir-white
+ (claro). Instalados em /usr/share/icons e selecionáveis em qualquer
+ ambiente de desktop (XFCE, GNOME, KDE, i3 etc.).
+
 Package: xfce-store
 Version: 1.7.1
 Architecture: amd64
