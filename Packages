@@ -35,17 +35,17 @@ Description: Qogir cursor themes (dark and white)
  ambiente de desktop (XFCE, GNOME, KDE, i3 etc.).
 
 Package: xfce-store
-Version: 1.7.1
+Version: 1.8
 Architecture: amd64
 Maintainer: xfce-store maintainers <maintainer@example.com>
 Installed-Size: 198
 Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), apt, pkexec | policykit-1
 Recommends: appstream, flatpak, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
-Filename: pool/main/xfce-store_1.7.1_amd64.deb
-Size: 78252
-MD5sum: ff1ee11ec010754c865f028346ce3dbb
-SHA1: e1331dde835c9f252768f7da6e0e5a218ec8f665
-SHA256: b5d6ff21928a41da67a3e2a037819c0861cd0bb139b903805ebdc9841afdc870
+Filename: pool/main/xfce-store_1.8_amd64.deb
+Size: 79000
+MD5sum: 77df8932c1098f0700e04d0891cbd524
+SHA1: 084ffed187e65ca6e1e22d09b4c45060cf8feddf
+SHA256: 1e1e3e09b7fec6cab97087f099b6b827f9a858227121bd8377051bd8810711bf
 Section: admin
 Priority: optional
 Description: app store for XFCE with Flathub and Debian packages
