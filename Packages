@@ -1,3 +1,24 @@
+Package: agbara-snapshots
+Version: 1.1.0
+Architecture: amd64
+Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
+Installed-Size: 153
+Depends: libbtrfsutil1t64 (>= 5.6), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.75.3), libgtk-3-0t64 (>= 3.21.5), btrfs-progs, pkexec, polkitd
+Recommends: grub2-common, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
+Filename: pool/main/agbara-snapshots_1.1.0_amd64.deb
+Size: 45680
+MD5sum: 4fa409f49c84e4968a95d262c742065b
+SHA1: c6484bdae233fc6851179629e547ccf2324c49d4
+SHA256: 91972d835e7993ca810b44b808138cfb587c9374e7b05621807f73e0df563d81
+Section: admin
+Priority: optional
+Description: graphical Btrfs snapshot manager for Agbara Linux
+ GTK 3 application to list, create, delete, protect and restore Btrfs
+ snapshots, send and receive backups and apply retention rules.
+ .
+ Privileged operations run through a separate helper authorized by PolicyKit.
+ An APT hook creates a snapshot of the system before packages are changed.
+
 Package: gerenciador-usuario
 Version: 1.0.0-1
 Architecture: amd64
