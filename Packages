@@ -1,15 +1,15 @@
 Package: agbara-snapshots
-Version: 1.1.0
+Version: 1.2.0
 Architecture: amd64
 Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
-Installed-Size: 153
-Depends: libbtrfsutil1t64 (>= 5.6), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.75.3), libgtk-3-0t64 (>= 3.21.5), btrfs-progs, pkexec, polkitd
-Recommends: grub2-common, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
-Filename: pool/main/agbara-snapshots_1.1.0_amd64.deb
-Size: 45680
-MD5sum: 4fa409f49c84e4968a95d262c742065b
-SHA1: c6484bdae233fc6851179629e547ccf2324c49d4
-SHA256: 91972d835e7993ca810b44b808138cfb587c9374e7b05621807f73e0df563d81
+Installed-Size: 182
+Depends: libbtrfsutil1t64 (>= 5.6), libc6 (>= 2.38), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.21.5), btrfs-progs, pkexec, polkitd, initramfs-tools-core
+Recommends: grub2-common, initramfs-tools, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
+Filename: pool/main/agbara-snapshots_1.2.0_amd64.deb
+Size: 51056
+MD5sum: b2a8cfe90a05768d7791f65c218eb241
+SHA1: 765a795faa50d318bec0ff33b76d6221d845b302
+SHA256: 6ea0a3ad99e1480815f1f2e703ada6afc30757a3d2292d7083155dc82f74397e
 Section: admin
 Priority: optional
 Description: graphical Btrfs snapshot manager for Agbara Linux
