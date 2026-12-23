@@ -6,6 +6,7 @@ Repositório oficial de pacotes `.deb` próprios do **Agbara Linux**.
 * `xfce-store` — https://github.com/ogoncas/xfce-store
 * `gerenciador-usuario` — https://github.com/ogoncas/gerenciador-usuario
 * `xfce4-modern-menu` — https://github.com/ogoncas/xfce4-modern-menu
+* `agbara-snapshots` — https://github.com/ogoncas/agbara-snapshots
 * `qogir-cursor-theme` — https://github.com/vinceliuice/Qogir-icon-theme/tree/master/src/cursors
 
 ## Como adicionar o repositório
