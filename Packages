@@ -56,17 +56,17 @@ Description: Qogir cursor themes (dark and white)
  ambiente de desktop (XFCE, GNOME, KDE, i3 etc.).
 
 Package: xfce-store
-Version: 1.9
+Version: 2.0
 Architecture: amd64
 Maintainer: xfce-store maintainers <maintainer@example.com>
-Installed-Size: 207
-Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), apt, pkexec | policykit-1
+Installed-Size: 276
+Depends: libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.76.0), libgtk-3-0t64 (>= 3.16.2), libxfce4panel-2.0-4 (>= 4.17.2), apt, pkexec | policykit-1
 Recommends: appstream, flatpak, xfce-polkit | mate-polkit | lxpolkit | polkit-1-auth-agent
-Filename: pool/main/xfce-store_1.9_amd64.deb
-Size: 83384
-MD5sum: 12b968ad59fc21c91f0e3fa2806548c6
-SHA1: cb447f22ab602a34774a374aab007d4a1e331684
-SHA256: c1d0b02462e4a2a31a6ed2212032a7821823d87d0dc60d57db1ce29e39a15f10
+Filename: pool/main/xfce-store_2.0_amd64.deb
+Size: 97240
+MD5sum: 815ec9b5e63972a6d4c9fbe3b11a79a4
+SHA1: 58bfaf576f8509f9077437d36a044864bf244242
+SHA256: 11bd8a65cb17756f890d83043d76e5df72fe5d61d1cb69cae00973876e0e1c82
 Section: admin
 Priority: optional
 Description: app store for XFCE with Flathub and Debian packages
