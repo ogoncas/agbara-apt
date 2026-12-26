@@ -20,17 +20,17 @@ Description: graphical Btrfs snapshot manager for Agbara Linux
  An APT hook creates a snapshot of the system before packages are changed.
 
 Package: gerenciador-usuario
-Version: 1.0.0-1
+Version: 1.2
 Architecture: amd64
 Maintainer: Mateus Calixto <contato@mateuscalixto.com.br>
-Installed-Size: 43
-Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.36.0), libgtk-3-0t64 (>= 3.5.12)
+Installed-Size: 61
+Depends: libc6 (>= 2.34), libcairo2 (>= 1.2.4), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.36.0), libgtk-3-0t64 (>= 3.11.5)
 Recommends: accountsservice, acl
-Filename: pool/main/gerenciador-usuario_1.0.0-1_amd64.deb
-Size: 10624
-MD5sum: 4e38eda2bcd96cc83ab091438b5b774d
-SHA1: f87aec11f0cc237e22c88575084e239e9a3b77cb
-SHA256: 05128f31c279253caa47c9b71cd0b7f51f426d5c115466b966439c03f8a83d69
+Filename: pool/main/gerenciador-usuario_1.2_amd64.deb
+Size: 13484
+MD5sum: 806964c93ab7a26534350bc8043a92ed
+SHA1: ce3d2d2e2396ea95ffe5deb86802e03b3feaa07f
+SHA256: 03c2a2af20e8415c9eb8057674d3ef1521e50dff3a22738becd4e05d17455712
 Section: xfce
 Priority: optional
 Description: Gerenciador de Usuário simples para XFCE
