@@ -1,36 +1,36 @@
 -----BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
+Hash: SHA256
 
-Date: Thu, 31 Dec 2026 23:42:12 +0000
+Origin: Agbara Linux
+Label: Agbara Linux APT Repo
+Suite: stable
+Codename: agbara
+Architectures: amd64 arm64 all
+Components: main
+Date: Fri, 01 Jan 2027 05:13:34 UTC
 MD5Sum:
- 3697bacd81d207f946ab80cf8b75610b             4423 Packages
- bd43dace956ad9a5c1be75f610c46d23             2004 Packages.gz
- 4b3e8e95bc40ca314e571b0ef07b5a47               38 Release
+ ab793dabb00d916bbc87581997ee4457             4464 Packages
+ 36515f1d0bf9d60574f0226db2545a34             2035 Packages.gz
 SHA1:
- ce5ca9f0a08c26c31efa477af853cf532b5c00b5             4423 Packages
- 19f09f97ca5199028b877d41c3d5c3d043c954ec             2004 Packages.gz
- fa86e919766f172b0436a7e420d7b00a7068c4c4               38 Release
+ 516895954c91aeaa20eafe6232aeaa2b2899d8d9             4464 Packages
+ 090ace25aaef1a2c3a84cd37bb5e07a00738e35b             2035 Packages.gz
 SHA256:
- b07493043335bdced8afcb5231d9f570526dc5d5e8129160772ae209f0e49ad0             4423 Packages
- 8bc0e22f990ead7be6dc4d1c5f311e59b45f0c42ac59cfc07c98a49385054347             2004 Packages.gz
- 85df0b739599e84726be144724e4ee01c2f2acf179ea09ee726b1cb6ba03dadd               38 Release
-SHA512:
- a0daa060d662c368f04f7a50c8b38d35cbe7fbcabfe533d2cfd70760c450543652580a54302cd607043c617964c8237a9f9de54882a7773fe93f06241a632c89             4423 Packages
- 71438e24a66f6e09d34b99d74ff710abce54cd7e4dcb320b7bf9713dbda56ddbd1199adab0259bde5def89ef6f46ed2f5e9e18e57bc946d3dc51d874c86a6ab7             2004 Packages.gz
- 54181c596eab3f2b9319ba5d33e701ac0c0cb430a3605e7728702316f520cdb550b376bfbee093665c15b9081964a4467dc164837d55a664a4a541582ec718ea               38 Release
+ ec5300a6ad89e7d329fe1b8cf2b562fc762eb9f838559b93bfc6f4262ce1a0e9             4464 Packages
+ f5e62673e7abbb905c450724f9db76747c5f1d9f1db221a100224965156755a7             2035 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEf2fdC9ZlU4oie8RALUJRYZmuMykFAms26GEACgkQLUJRYZmu
-Myl1aw/9E+hZ1C8EUj5FsOtWQe5EmF0R1Nv/iL81DzdEw1kHVcNAH+KAZQN2vQ22
-JfHNxCZQ1r3iAm+W+HahTshVkEpevmm9YdiBk2PtI8oGSFINn5viCUNXe18omq21
-G+57GZzvRnUAaV3G2cJ53tNAQvLkxuruza9SA+1k7zJLYtMDW5ThFcWeAU67mNRL
-14dawUNjRgP/DH+HHrovXEu6bEOx0iqrvtebodDbfJzAW6vvbY89cfRthvYFdf00
-kBLIVFMEWdVn1dNom+P4IztmR9CKsL+kmuBfeI4kArUHBM89r/28Edy+3Gyvq20H
-8WWnP7bjFvAC8hLGAmSRwUTXHFuS7J1dY+UmvUKXWi8VHkm4l0gEU+5kWFFWOCrN
-EzR0sup6BZu9IjFSCxrSahxqczkmVVpprvoL5JppCfUCz6C7MMa+qRpRJ7tgz4Uj
-NqWbjnseDWjNFeYzKBDZivG7kyNEgnXCo3hjonWHMPYyyfUJnrTkeJ7wk7vvdf+Y
-ILX2Gwklwopt5EAyIaWev7fQv3kVk4gjMxRzRKjWZHakvyvr4cqYdhEocb/TQgZH
-3zb9bzMwn2bTVZ3hcCSzL9QyqnxZfpKFtzAcocywxfnDS/Kevw+7pTb9GOK7vC25
-Xr97m1I4ULILyGG1CiAKpNqJMAEd4AyfyyLJp8bt+/hl8SFRlSA=
-=UJCs
+iQJPBAEBCAA5FiEEf2fdC9ZlU4oie8RALUJRYZmuMykFAms3NiobFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJEC1CUWGZrjMpPVgP/36hIe/QN5deleuB4Iwi
+t7fUTIHgGrUGhr41wGX2kUshjlW6pR8NtxSiIDwznqkEZS3HW1jCIXYTE1hai0Ub
+xmnP0/ZuUJGiCWWuCkuPkKjQ5cjf3QxjIF7VQJG7pqhOQdu9z0sS1W6dUOGFne99
+0fqifpLCN5LPlZDbA7clZdJlRUw3rI29qzMfas7in13IbfwFvRpwQrah+JGBLFZE
+9jWn1MyNF5EVE4dwwJfp3nLY65QheIDnFgyHkLC4sA65r3zDVh+kov1NGAxt55ln
+pma6mgxQG53PUns7sJYhicDX4vygnIKXxAcQSUdGuY1hWjlkYQIm2NqiA4yBuRLy
+VU5ki5C4ypnGooGDDB2kQYbsB1ok1QOGXg32osL8YXM0wG7aQ/2MvC4Elz9PPtL6
+citYWtRUQ7C8vZ/7VSP1+HEbMYFXXOFOtojxKWeddVAo1B7p4jDRGt3IJwNOMvWl
+sazHemp1cQV/WasvQXceXctM9wml6Y1ygL5+wkxsbu6fnhvezBL+bblP84Mw8pEi
+kFC2TAVTY63lfYGt9xiSl/QJ3mxHfeeORK//YrYSvPsJvLibyn4ZvWERfh8zw5DI
+gRFvjgnRjdlSiSa7xQarvt9bwGCesxVinoRrEoSVS72aFHyx3EYZisUVnb4UA3/B
+fVykpXlCi8do5hBk7gfJtxvh
+=9nob
 -----END PGP SIGNATURE-----
