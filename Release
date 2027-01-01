@@ -1,16 +1,17 @@
-Origin: Agbara Linux
-Label: Agbara Linux APT Repo
-Suite: stable
-Codename: agbara
-Architectures: amd64 arm64 all
-Components: main
-Date: Fri, 01 Jan 2027 05:13:34 UTC
+Date: Fri, 01 Jan 2027 05:44:10 +0000
 MD5Sum:
- ab793dabb00d916bbc87581997ee4457             4464 Packages
- 36515f1d0bf9d60574f0226db2545a34             2035 Packages.gz
+ 493853201becf61ca8a3191ade4551e7             6629 Packages
+ a7519f8adc274f076c67bdb3927f43c2             2293 Packages.gz
+ 6b95f77fcc6dc9347d4743cb4c2d305e               38 Release
 SHA1:
- 516895954c91aeaa20eafe6232aeaa2b2899d8d9             4464 Packages
- 090ace25aaef1a2c3a84cd37bb5e07a00738e35b             2035 Packages.gz
+ d2f9cb1f7672a6814056f692fba4df772b73a7ea             6629 Packages
+ 94915c7790e0436cf7105cd0e240cf603fc53d7a             2293 Packages.gz
+ 10e67be69b5666ace7ab9fba9c5da6deec683f7f               38 Release
 SHA256:
- ec5300a6ad89e7d329fe1b8cf2b562fc762eb9f838559b93bfc6f4262ce1a0e9             4464 Packages
- f5e62673e7abbb905c450724f9db76747c5f1d9f1db221a100224965156755a7             2035 Packages.gz
+ 1ee401bdfbfdd8493f24d0254ef06b53bd9246fffe14405d022a824f69728341             6629 Packages
+ 36981adbd344cb26f028cdedd80d153dab6ef5d990dbf5d19a497e6a71e78f15             2293 Packages.gz
+ 694cf013a09d071889d449db1d65535109d9967edcaa7f945d32fe578859c45c               38 Release
+SHA512:
+ 4d144f64e5328a921842326f2e7b47bfb99443a556b7308349603b579bfa5881ee0f47c470da5d4f04c45a94eb58b0484eb6c1e7fd934fd2ff6d44597f77f769             6629 Packages
+ a69326483ec67250df56f7f42d6a4b7c2a4125c00d5d85a3d52ffd932a6d0e85e1ddbbf87039f08b27399f941cecfb2300878ace714237864a5616f54206be10             2293 Packages.gz
+ 0cebab77efb5e39544b85bf8d75d38acd432b15572606d74ad2457905fcf395248a0b07495f707aa37eab1b89ca8f9c6dfa9951e8f8799a7f4c4ad8abb0936f7               38 Release
